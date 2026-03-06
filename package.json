@@ -1,0 +1,17 @@
+{
+  "name": "otp-forwarder-bot",
+  "version": "1.0.0",
+  "description": "Forwards OTPs from ivasms.com to a Telegram group",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.15.6",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
